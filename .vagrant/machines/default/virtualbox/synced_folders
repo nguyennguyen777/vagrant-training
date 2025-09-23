@@ -1,0 +1,1 @@
+{"virtualbox":{"/var/www/html":{"create":true,"owner":"www-data","group":"www-data","guestpath":"/var/www/html","hostpath":"D:/chuyendephattrienweb1/vagrant-training/sources","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"D:/chuyendephattrienweb1/vagrant-training","disabled":false,"__vagrantfile":true}}}
